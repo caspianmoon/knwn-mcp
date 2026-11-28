@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.knwn/knwn",
+  "title": "KNWN",
+  "description": "See how ChatGPT, Perplexity, Gemini and other AI engines mention and cite your brand.",
+  "websiteUrl": "https://knwn.app/docs/mcp",
+  "repository": {
+    "url": "https://github.com/caspianmoon/knwn-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://knwn.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://knwn.app/landing/assets/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.knwn.app"
+    }
+  ]
+}

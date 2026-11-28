@@ -1,0 +1,11 @@
+{
+  "name": "knwn",
+  "version": "1.0.0",
+  "description": "See how AI engines mention and cite your brand, with the answers behind every number.",
+  "mcpServers": {
+    "knwn": {
+      "httpUrl": "https://mcp.knwn.app"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

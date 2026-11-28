@@ -1,0 +1,14 @@
+{
+  "name": "knwn",
+  "owner": {
+    "name": "KNWN",
+    "email": "support@knwn.app"
+  },
+  "plugins": [
+    {
+      "name": "knwn",
+      "source": "./",
+      "description": "AI visibility for your brand: the KNWN MCP server plus audit and competitor gap skills."
+    }
+  ]
+}

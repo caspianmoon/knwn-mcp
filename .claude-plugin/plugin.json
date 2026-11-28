@@ -1,0 +1,14 @@
+{
+  "name": "knwn",
+  "version": "1.0.0",
+  "description": "See how ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite your brand, with the answers behind every number. Connects the KNWN MCP server and adds AI visibility skills.",
+  "author": {
+    "name": "KNWN",
+    "email": "support@knwn.app",
+    "url": "https://knwn.app"
+  },
+  "homepage": "https://knwn.app/docs/mcp",
+  "repository": "https://github.com/caspianmoon/knwn-mcp",
+  "license": "MIT",
+  "keywords": ["ai visibility", "geo", "aeo", "brand monitoring", "citations", "seo", "marketing", "mcp"]
+}
