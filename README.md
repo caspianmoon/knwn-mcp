@@ -65,7 +65,7 @@ Or install the plugin, which adds the server plus the [AI visibility audit](skil
 
 ```
 /plugin marketplace add caspianmoon/knwn-mcp
-/plugin install knwn@knwn
+/plugin install knwn-mcp@knwn
 ```
 </details>
 

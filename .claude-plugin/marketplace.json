@@ -2,12 +2,12 @@
   "name": "knwn",
   "description": "KNWN for Claude Code: see how AI engines mention and cite your brand, with the answers behind every number.",
   "owner": {
-    "name": "KNWN",
+    "name": "Personno Inc.",
     "email": "support@knwn.app"
   },
   "plugins": [
     {
-      "name": "knwn",
+      "name": "knwn-mcp",
       "source": "./",
       "description": "AI visibility for your brand: the KNWN MCP server plus audit and competitor gap skills."
     }
