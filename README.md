@@ -84,10 +84,10 @@ The Codex app and IDE extension share these settings.
 <summary><b>Gemini CLI</b></summary>
 
 ```sh
-gemini extensions install https://github.com/caspianmoon/knwn-mcp
+gemini extensions install https://github.com/caspianmoon/knwn-gemini
 ```
 
-Gemini CLI opens the KNWN sign-in the first time it uses the server.
+Gemini CLI opens the KNWN sign-in the first time it uses the server. The extension lives in [caspianmoon/knwn-gemini](https://github.com/caspianmoon/knwn-gemini).
 </details>
 
 <details>
