@@ -10,5 +10,24 @@
   "homepage": "https://knwn.app/docs/mcp",
   "repository": "https://github.com/caspianmoon/knwn-mcp",
   "license": "MIT",
-  "keywords": ["ai visibility", "geo", "aeo", "brand monitoring", "citations", "seo", "marketing", "mcp"]
+  "keywords": [
+    "ai visibility",
+    "geo",
+    "aeo",
+    "brand monitoring",
+    "citations",
+    "seo",
+    "marketing",
+    "mcp"
+  ],
+  "icon": "assets/knwn-icon.svg",
+  "documentationUrl": "https://knwn.app/docs/mcp",
+  "supportUrl": "https://knwn.app/contact",
+  "privacyPolicyUrl": "https://knwn.app/privacy",
+  "termsOfServiceUrl": "https://knwn.app/terms",
+  "network": {
+    "hosts": [
+      "mcp.knwn.app"
+    ]
+  }
 }
